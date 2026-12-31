@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply m-0 h-full w-full overflow-hidden;
+  }
+
+  body {
+    @apply min-w-[320px] bg-lodge-ink font-sans text-lodge-cream;
+  }
+
+  button,
+  a {
+    color: inherit;
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid #ead9aa;
+    outline-offset: 4px;
+  }
+}
